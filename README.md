@@ -1,1 +1,1 @@
-# mongoose-express-react-mongo
+mongo,mongoose,prisma,react,express
